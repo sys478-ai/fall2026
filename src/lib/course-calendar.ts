@@ -46,6 +46,7 @@ export function generateCourseMeetingDates(): GeneratedMeetingDate[] {
     courseCalendar.meetingDays.map(dayName => meetingDayIndexByName[dayName as MeetingDayName])
   );
   const holidaysByDate = new Map(courseCalendar.holidays.map(holiday => [holiday.date, holiday]));
+  const skipDates = new Set<string>(courseCalendar.skipDates);
   const meetingDates: GeneratedMeetingDate[] = [];
   const currentDate = parseLocalDate(courseCalendar.startDate);
   const endDate = parseLocalDate(courseCalendar.endDate);
@@ -56,7 +57,9 @@ export function generateCourseMeetingDates(): GeneratedMeetingDate[] {
       const date = formatIsoDate(currentDate);
       const holiday = holidaysByDate.get(date);
 
-      if (holiday) {
+      if (skipDates.has(date)) {
+        // No class and no schedule entry.
+      } else if (holiday) {
         meetingDates.push({
           date,
           dateLabel: formatMeetingDate(date),

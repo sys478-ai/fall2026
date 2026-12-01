@@ -11,7 +11,7 @@ prev_assignment: 'symposium-01'
 next_assignment: 'symposium-03'
 ---
 
-**Part 2 of 5** on the way to the AI & Society Symposium (Nov. 17). Team deliverable, 10 points.
+**Part 2 of 6** on the way to the AI & Society Symposium (Nov. 17). Team deliverable, 10 points.
 
 ## What You're Doing
 

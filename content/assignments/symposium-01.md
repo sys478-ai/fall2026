@@ -10,7 +10,7 @@ draft: 0
 next_assignment: 'symposium-02'
 ---
 
-**Part 1 of 5** on the way to the AI & Society Symposium (Nov. 17). Team deliverable, 5 points.
+**Part 1 of 6** on the way to the AI & Society Symposium (Nov. 17). Team deliverable, 5 points.
 
 ## What You're Doing
 

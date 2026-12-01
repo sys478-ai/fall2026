@@ -8,8 +8,10 @@ due_date: '2026-11-17'
 due_time: '02:30PM'
 draft: 0
 prev_assignment: 'symposium-05'
-next_assignment: 'symposium-07'
 ---
+
+**Part 6 of 6** on the way to the AI & Society Symposium (Nov. 17). Team deliverable, 45 points.
+
 
 > ## Symposium Details
 > The Fall 2026 Senior Year Seminar (SYS) Showcase will take place on **Tuesday, November 17, from 2:30–4:30 p.m.** in Alumni Hall at UNC Asheville. Attendance is mandatory.
