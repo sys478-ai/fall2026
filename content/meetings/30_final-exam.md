@@ -8,17 +8,17 @@ draft: 0
 
 ## Slides and Introduction (15 mins)
 
-Link to the slides.
+* [Slides & Introduction](https://docs.google.com/presentation/d/1aj7kl_WMmpP6kSUv1xczwGo5yAK6JMMFjy0pZNizs8U/edit?usp=sharing)
 
 ## Activity 1. Individual Analysis (15 mins)
 
-{% final-exam-teams %}
-
-Explore the product cards assigned to your team. Answer the following questions using [this Google Form](#).
+Explore the product cards assigned to your team. Answer the following questions in the [Pre-Discussion Questionnaire](https://forms.gle/Sc7X1wP3tns1VUZu9).
 
 1. Which products or capabilities seem particularly valuable? Why?
 2. What questions or concerns immediately come to mind?
 3. What would you want to know that the advertisements don't tell you?
+
+{% final-exam-teams %}
 
 ## Activity 2. Explore and Compare (20 mins)
 
@@ -32,34 +32,32 @@ Explore your three pairs of products:
 
 **Zoom out:** Imagine these technologies become inexpensive and widely adopted. How might they change our everyday lives, institutions, industries, or society?
 
-## Activity 3. Imagine Alternatives (25 mins)
+## Activity 3. Imagine Alternatives (20 mins)
 
-Choose one or two product pairs that interest your team.
-
-**Imagine different futures involving these technologies.**
+Choose one or two product pairs that interest your team, and imagine how these technologies might evolve over the next ten years.
 
 - How else might these technologies be designed or used?
 - What other ways might we accomplish the same goals, with or without these technologies?
 
-Explore the possibilities and consider how different people might experience these futures.
+Consider how different people might experience these changes.
 
-Feel free to sketch, annotate the cards, or use sticky notes.
+## Activity 4. Synthesize (15 mins)
 
-## Activity 4. Recommend (15 mins)
+Reflect on your group's discussion. What were the most important or interesting ideas that emerged?
 
-What are the most important things that researchers developing this technology should understand from your discussion?
+Identify at least three insights and document them via the [Group Insights Questionnaire](https://forms.gle/uqso2Dc6KjNyRNXV6) (one form per team).
 
-Document at least three important insights from your discussion.
+For each insight, describe:
 
-| What we discussed | Why it matters |
-|--|--|
-| | |
-| | |
-| | |
+- What you identified.
+- Why it matters.
 
-These could include opportunities, concerns, tensions, alternative possibilities, or unresolved questions. You do not need to reach consensus. Differences of opinion are also valuable.
+Your insights might include opportunities, concerns, tensions, alternative possibilities, or unresolved questions.
 
-## Activity 5. Share and Discuss (25 mins)
+You do not need to reach consensus. Differences of opinion are also valuable.
+
+
+## Activity 5. Share and Discuss (20 mins)
 
 Each team will introduce its products and share some of the ideas they discussed.
 
@@ -68,8 +66,27 @@ As a class, identify common themes, concerns, and opportunities across the diffe
 
 ## Activity 6. Individual Exit Reflection (10 mins)
 
-Answer the following questions using [this Google Form](#).
+Answer the following questions on the [Post-Discussion Questionnaire](https://forms.gle/iy3mQVT1G6FYyAow5).
 
 1. What do you think are the most important opportunities or concerns associated with this emerging technology? Why?
-2. What do you think researchers developing this technology should understand or pay attention to?
+2. What do you think people developing this technology should understand or pay attention to?
 3. What additional information or experiences would help you better evaluate the potential implications of this technology?
+
+## Consent to participate in research
+Before you leave, please read the consent form and consider whether you would consent to have your responses analyzed as part of a larger research study. 
+
+## Workshop Completion Checklist
+
+Before you leave, please verify that you have completed the following:
+
+- [ ] I completed the [Pre-Discussion Questionnaire](https://forms.gle/Sc7X1wP3tns1VUZu9).
+- [ ] My group submitted the [Group Insights Questionnaire](https://forms.gle/uqso2Dc6KjNyRNXV6).
+- [ ] I completed the [Post-Discussion Questionnaire](https://forms.gle/iy3mQVT1G6FYyAow5).
+
+## Optional Research Participation
+
+Please consider whether you would be willing to have your workshop contributions, including written responses and recorded discussions, used as part of a larger research study.
+
+If you wish, read the consent document and indicate your preference using [this form](https://forms.gle/kFzq9orfZKrgV1pHA).
+
+Research participation is entirely voluntary. Your decision will not affect your grade in this course.
