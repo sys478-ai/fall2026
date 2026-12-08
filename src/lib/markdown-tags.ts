@@ -9,6 +9,7 @@
  *   - {% schedule %} (see schedule-embed.ts)
  *   - {% step-strip %} / {% endstep-strip %} (see step-strip.ts)
  *   - {% no-copy %}
+ *   - {% final-exam-teams %}
  *   - {: .class #id } (Kramdown-style inline attribute lists)
  *
  * For now, we implement these as a pre-processing step that rewrites tags
@@ -34,6 +35,9 @@ export function preprocessMarkdownTags(markdown: string): string {
 
   // {% no-copy %} -> <!-- no-copy-button -->
   result = result.replace(/{%\s*no-copy\s*%}/gi, '<!-- no-copy-button -->');
+
+  // {% final-exam-teams %} -> <!-- final-exam-teams -->
+  result = result.replace(/{%\s*final-exam-teams\s*%}/gi, '<!-- final-exam-teams -->');
 
   // {: .class #id } / {:.class} / {:. class} -> <!-- .class --> (consumed by markdown post-processor)
   // Matches Kramdown-style inline attribute lists on their own line

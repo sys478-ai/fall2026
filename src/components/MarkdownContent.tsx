@@ -6,7 +6,10 @@ import { useFlipCards } from '@/hooks/useFlipCards';
 import { usePatternCaseTabs } from '@/hooks/usePatternCaseTabs';
 import { useSequences } from '@/hooks/useSequences';
 import { useResourcePopovers } from '@/hooks/useResourcePopovers';
+import FinalExamTeamCards from '@/components/FinalExamTeamCards';
 import hljs from 'highlight.js';
+
+const FINAL_EXAM_TEAMS_MARKER = /(?:<p>\s*)?<!--\s*final-exam-teams\s*-->(?:\s*<\/p>)?/i;
 
 interface MarkdownContentProps {
   content: string;
@@ -376,10 +379,26 @@ export default function MarkdownContent({ content, className }: MarkdownContentP
     });
   }, [content]);
 
+  const teamsMarker = content.match(FINAL_EXAM_TEAMS_MARKER);
+  const proseClassName = `prose prose-lg max-w-none ${className || ''}`;
+
+  if (teamsMarker && teamsMarker.index !== undefined) {
+    const before = content.slice(0, teamsMarker.index);
+    const after = content.slice(teamsMarker.index + teamsMarker[0].length);
+
+    return (
+      <div ref={contentRef} className={proseClassName}>
+        {before ? <div dangerouslySetInnerHTML={{ __html: before }} suppressHydrationWarning /> : null}
+        <FinalExamTeamCards />
+        {after ? <div dangerouslySetInnerHTML={{ __html: after }} suppressHydrationWarning /> : null}
+      </div>
+    );
+  }
+
   return (
     <div
       ref={contentRef}
-      className={`prose prose-lg max-w-none ${className || ''}`}
+      className={proseClassName}
       dangerouslySetInnerHTML={{ __html: content }}
       suppressHydrationWarning
     />

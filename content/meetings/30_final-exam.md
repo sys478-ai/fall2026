@@ -6,103 +6,70 @@ module_id: 5
 draft: 0
 ---
 
-**This is not a traditional exam.** You are not expected to know anything about neuromorphic computing beforehand. The goal is to apply what you've learned this semester to a new and unfamiliar technology.
+## Slides and Introduction (15 mins)
+
+Link to the slides.
+
+## Activity 1. Individual Analysis (15 mins)
+
+{% final-exam-teams %}
+
+Explore the product cards assigned to your team. Answer the following questions using [this Google Form](#).
+
+1. Which products or capabilities seem particularly valuable? Why?
+2. What questions or concerns immediately come to mind?
+3. What would you want to know that the advertisements don't tell you?
+
+## Activity 2. Explore and Compare (20 mins)
+
+Begin by sharing your individual observations with your teammates.
+
+Explore your three pairs of products:
+
+- When might these products be helpful?
+- When might they create problems?
+- What changes when these technologies are used in different contexts?
+
+**Zoom out:** Imagine these technologies become inexpensive and widely adopted. How might they change our everyday lives, institutions, industries, or society?
+
+## Activity 3. Imagine Alternatives (25 mins)
+
+Choose one or two product pairs that interest your team.
+
+**Imagine different futures involving these technologies.**
+
+- How else might these technologies be designed or used?
+- What other ways might we accomplish the same goals, with or without these technologies?
+
+Explore the possibilities and consider how different people might experience these futures.
+
+Feel free to sketch, annotate the cards, or use sticky notes.
+
+## Activity 4. Recommend (15 mins)
+
+What are the most important things that researchers developing this technology should understand from your discussion?
+
+Document at least three important insights from your discussion.
+
+| What we discussed | Why it matters |
+|--|--|
+| | |
+| | |
+| | |
+
+These could include opportunities, concerns, tensions, alternative possibilities, or unresolved questions. You do not need to reach consensus. Differences of opinion are also valuable.
+
+## Activity 5. Share and Discuss (25 mins)
+
+Each team will introduce its products and share some of the ideas they discussed.
 
 
+As a class, identify common themes, concerns, and opportunities across the different technologies.
 
-<!-- 
-**Tuesday, December 8 | 100 minutes**
+## Activity 6. Individual Exit Reflection (10 mins)
 
-Throughout the semester, we've examined how emerging technologies work, whose interests they serve, and how choices about their design and deployment shape society.
+Answer the following questions using [this Google Form](#).
 
-For our final exam, we'll bring these ideas together through a collaborative workshop focused on **BRAID**, an NSF-funded research project investigating a new approach to computing inspired by the human cerebellum.
-
-We'll explore how this technology works, consider a possible application in detecting abnormal heart rhythms, and discuss the opportunities, uncertainties, and ethical questions it raises.
-
-We'll also provide feedback on a learning module developed by a student researcher. Your responses will help us understand which explanations are useful and which could be improved.
-
-**This is not a traditional exam.** You are not expected to know anything about neuromorphic computing beforehand. The goal is to apply what you've learned this semester to a new and unfamiliar technology.
-
-## Today's Agenda
-
-### 1. Introducing BRAID: An Emerging Technology (10 minutes)
-
-We'll introduce the research project and a possible future application involving cardiac anomaly detection.
-
-**Individual reflection:**
-
-- What seems promising or interesting about this technology?
-- What questions or concerns come to mind?
-- What would you want to know before deciding whether it should be used in a healthcare setting?
-
-Record your initial thoughts. We'll return to them later.
-
-### 2. Exploring the Technology (25 minutes)
-
-Work through a short learning module explaining how the technology works.
-
-As you go, pay attention to:
-
-- What helps you understand the technology.
-- What seems confusing or difficult to follow.
-- What surprises you or raises new questions.
-
-We'll ask you to share feedback on the explanations and visualizations. This is an evaluation of the learning materials, not a test of your abilities.
-
-### 3. Making Sense of the Technology (15 minutes)
-
-We'll revisit some of the explanations together and discuss:
-
-- How does the system recognize when something unusual happens?
-- What roles do the accelerator and brake play?
-- How might this approach be useful for detecting abnormal heart rhythms?
-- What remains unclear?
-
-You don't need to master the technical details. We're interested in how you interpret the explanations and what questions remain.
-
-### 4. Applying Our Analytical Toolkit (20 minutes)
-
-Now consider the technology from a broader perspective.
-
-**Imagine that a hospital is considering whether to participate in an early research pilot involving this technology.**
-
-In small groups, use the analytical questions we developed in our previous class to consider:
-
-1. **Potential benefits:** What problems might this technology help address?
-2. **Evidence and uncertainty:** What would we need to know before evaluating its claims?
-3. **Design choices:** What technical decisions might influence its performance, reliability, or safety?
-4. **People and institutions:** Who might benefit, and who might face risks?
-5. **Alternatives:** What other approaches might address the same problem?
-
-### 5. Deliberation: What Would Responsible Development Look Like? (20 minutes)
-
-Each group develops a recommendation:
-
-**Under what conditions, if any, should this technology move forward toward real-world testing or deployment?**
-
-Consider what evidence, safeguards, oversight, or additional research would be necessary.
-
-Share your recommendation with the class, including one important uncertainty or trade-off.
-
-### 6. Final Reflection (10 minutes)
-
-Return to your initial impressions from Part 1.
-
-Reflect individually:
-
-1. Has your understanding or evaluation of the technology changed? If so, how?
-2. Did learning more about how the technology works influence your thinking about its possible benefits, risks, or societal implications?
-3. What was most helpful or confusing about the learning module?
-4. What questions would you want researchers to investigate next?
-
-## What to Submit
-
-Submit an individual workshop response containing:
-
-- Your initial impressions and questions from Part 1.
-- Your feedback on the learning module.
-- Your final reflection from Part 6.
-
-Your group's analysis and recommendations will be shared during the workshop.
-
-**You will be evaluated on your thoughtful participation and engagement with the material, not on your prior technical knowledge or whether you reach a particular conclusion about the technology.** -->
+1. What do you think are the most important opportunities or concerns associated with this emerging technology? Why?
+2. What do you think researchers developing this technology should understand or pay attention to?
+3. What additional information or experiences would help you better evaluate the potential implications of this technology?
