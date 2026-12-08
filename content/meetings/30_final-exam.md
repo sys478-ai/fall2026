@@ -10,6 +10,17 @@ draft: 0
 
 * [Slides & Introduction](https://docs.google.com/presentation/d/1aj7kl_WMmpP6kSUv1xczwGo5yAK6JMMFjy0pZNizs8U/edit?usp=sharing)
 
+### Potential Capabilities of Cerebellum-Inspired Chips
+
+- **Energy efficiency:** Computing with very little power.
+- **Adaptability:** Learning and adapting from limited experiences.
+- **Anomaly detection:** Recognizing unexpected events or patterns.
+- **Local processing:** Processing information without relying on the cloud.
+- **Rapid response:** Responding to events in real time.
+- **Flexible deployment:** Operating continuously in small, standalone devices, even without internet connectivity.
+
+These are ***potential capabilities*** being explored through ongoing research.
+
 ## Activity 1. Individual Analysis (15 mins)
 
 Explore the product cards assigned to your team. Answer the following questions in the [Pre-Discussion Questionnaire](https://forms.gle/Sc7X1wP3tns1VUZu9).

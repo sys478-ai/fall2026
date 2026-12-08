@@ -26,9 +26,9 @@ function EmphasizedText({ text }: { text: string }) {
     <>
       {parts.map((part, index) =>
         part.startsWith('**') && part.endsWith('**') ? (
-          <strong key={index} className="font-bold text-indigo-700 dark:text-indigo-300">
+          <em key={index} className="font-normal text-inherit italic">
             {part.slice(2, -2)}
-          </strong>
+          </em>
         ) : (
           part
         )
